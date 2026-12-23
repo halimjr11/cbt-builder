@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "halimjr11-cbt-builder",
+  "version": "1.0.0",
+  "description": "Framework-agnostic Computer-Based Test (CBT) plugin and skills kit powered by Antislop quality gates and Serena semantic code workflows.",
+  "owner": {
+    "name": "halimjr11",
+    "url": "https://github.com/halimjr11"
+  },
+  "plugins": [
+    {
+      "name": "cbt-builder",
+      "source": "./",
+      "description": "Framework-agnostic CBT architecture blueprint, desktop & mobile wireframes, Serena semantic code workflows, Antislop quality gates, defensive security hardening, and RTD QA.",
+      "version": "1.0.0"
+    }
+  ]
+}

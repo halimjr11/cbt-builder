@@ -1,0 +1,6 @@
+{
+  "name": "cbt-builder",
+  "version": "1.0.0",
+  "description": "Framework-agnostic Computer-Based Test (CBT) blueprint, UI/UX wireframes, Serena semantic code workflows, Antislop quality gates, defensive security hardening, and release readiness.",
+  "contextFileName": "AGENTS.md"
+}

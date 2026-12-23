@@ -1,0 +1,21 @@
+{
+  "name": "cbt-builder",
+  "displayName": "CBT Builder Kit",
+  "version": "1.0.0",
+  "description": "Framework-agnostic Computer-Based Test (CBT) blueprint, UI/UX wireframes, Serena semantic code workflows, Antislop quality gates, defensive security hardening, and release readiness.",
+  "author": {
+    "name": "halimjr11",
+    "url": "https://github.com/halimjr11"
+  },
+  "homepage": "https://github.com/halimjr11/cbt-builder",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/halimjr11/cbt-builder"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Design a framework-agnostic CBT blueprint and data contract for my exam domain",
+    "Create Antislop-powered desktop and mobile CBT wireframes for exam and admin flows",
+    "Implement and harden CBT exam endpoints using Serena semantic code workflows and RTD QA"
+  ]
+}

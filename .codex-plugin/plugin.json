@@ -1,0 +1,9 @@
+{
+  "name": "cbt-builder",
+  "version": "1.0.0",
+  "description": "Framework-agnostic Computer-Based Test (CBT) blueprint, UI/UX wireframes, Serena semantic code workflows, Antislop quality gates, defensive security hardening, and release readiness.",
+  "author": "halimjr11",
+  "repository": "https://github.com/halimjr11/cbt-builder",
+  "license": "MIT",
+  "skills": "./skills"
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="CBT Builder Kit">
+  <rect x="14" y="14" width="100" height="100" rx="22" fill="#0F2D52"/>
+  <rect x="26" y="28" width="76" height="52" rx="8" fill="#FFFFFF"/>
+  <rect x="34" y="38" width="34" height="6" rx="3" fill="#0F2D52"/>
+  <rect x="34" y="50" width="24" height="5" rx="2.5" fill="#64748B"/>
+  <rect x="34" y="61" width="28" height="5" rx="2.5" fill="#64748B"/>
+  <circle cx="84" cy="54" r="14" fill="#1D6FEB"/>
+  <path d="M77.5 54.5L82 59L91 49.5" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="44" y="90" width="40" height="8" rx="4" fill="#38BDF8"/>
+</svg>

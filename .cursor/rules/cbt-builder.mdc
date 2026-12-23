@@ -1,0 +1,10 @@
+---
+description: Framework-agnostic CBT architecture, Antislop quality gates, Serena semantic code workflows, and defensive security invariants.
+alwaysApply: true
+---
+
+Follow the CBT Builder Kit invariants in `AGENTS.md` and use the modular skills in `skills/`:
+- `skills/cbt-blueprint/SKILL.md`
+- `skills/cbt-wireframe/SKILL.md`
+- `skills/cbt-code-craft/SKILL.md`
+- `skills/cbt-hardening-qa/SKILL.md`
